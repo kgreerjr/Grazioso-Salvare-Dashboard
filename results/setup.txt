@@ -1,0 +1,16 @@
+1. import
+  animals already has 10000 records, skipping import
+2. migration
+  added breed_tags to 0 records
+  water     regex  17  breed_tags  17  same dogs
+  mountain  regex  19  breed_tags  19  same dogs
+  disaster  regex  28  breed_tags  28  same dogs
+3. validator
+  $jsonSchema validator on, 1 existing record(s) don't pass it
+    {'rec_num': 8055, 'animal_id': 'A749253', 'age_upon_outcome_in_weeks': -7.04335317460317}
+4. indexes
+  indexes: _id_, rec_num_unique, rescue_filter
+5. app user
+  using GS_MONGO_PASSWORD from .env
+  database user aac_app has role aacDashboard
+setup done

@@ -1,0 +1,14 @@
+authentication
+  PASS  a connection with no login can't read the aac database
+least privilege (signed in as the app user)
+  PASS  can read animals
+  PASS  delete from animals - refused (Unauthorized)
+  PASS  drop a collection - refused (Unauthorized)
+  PASS  create an index - refused (Unauthorized)
+  PASS  read the admin database - refused (Unauthorized)
+  PASS  change the audit log - refused (Unauthorized)
+schema validation
+  PASS  missing fields and a list for animal_id - rejected by the validator
+  PASS  unknown animal type - rejected by the validator
+  PASS  negative age - rejected by the validator
+10 of 10 checks passed
