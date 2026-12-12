@@ -1,0 +1,4 @@
+# for running the tests, mongomock stands in for MongoDB
+-r requirements.txt
+pytest==9.1.1
+mongomock==4.3.0

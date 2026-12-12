@@ -1,0 +1,83 @@
+[
+  {
+    "rescue": "water",
+    "query": "v1.0 regex, no index",
+    "stage": "COLLSCAN",
+    "returned": 17,
+    "keys": 0,
+    "docs": 10000,
+    "median_ms": 4.293
+  },
+  {
+    "rescue": "water",
+    "query": "v1.0 regex, new index",
+    "stage": "IXSCAN",
+    "returned": 17,
+    "keys": 552,
+    "docs": 200,
+    "median_ms": 0.718
+  },
+  {
+    "rescue": "water",
+    "query": "v2.0 breed_tags, new index",
+    "stage": "IXSCAN",
+    "returned": 17,
+    "keys": 21,
+    "docs": 17,
+    "median_ms": 0.2
+  },
+  {
+    "rescue": "mountain",
+    "query": "v1.0 regex, no index",
+    "stage": "COLLSCAN",
+    "returned": 19,
+    "keys": 0,
+    "docs": 10000,
+    "median_ms": 3.903
+  },
+  {
+    "rescue": "mountain",
+    "query": "v1.0 regex, new index",
+    "stage": "IXSCAN",
+    "returned": 19,
+    "keys": 698,
+    "docs": 272,
+    "median_ms": 1.076
+  },
+  {
+    "rescue": "mountain",
+    "query": "v2.0 breed_tags, new index",
+    "stage": "IXSCAN",
+    "returned": 19,
+    "keys": 26,
+    "docs": 19,
+    "median_ms": 0.353
+  },
+  {
+    "rescue": "disaster",
+    "query": "v1.0 regex, no index",
+    "stage": "COLLSCAN",
+    "returned": 28,
+    "keys": 0,
+    "docs": 10000,
+    "median_ms": 4.444
+  },
+  {
+    "rescue": "disaster",
+    "query": "v1.0 regex, new index",
+    "stage": "IXSCAN",
+    "returned": 28,
+    "keys": 870,
+    "docs": 389,
+    "median_ms": 1.423
+  },
+  {
+    "rescue": "disaster",
+    "query": "v2.0 breed_tags, new index",
+    "stage": "IXSCAN",
+    "returned": 28,
+    "keys": 35,
+    "docs": 28,
+    "median_ms": 0.704
+  }
+]
